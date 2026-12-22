@@ -10,3 +10,4 @@ def avg(records):
 if __name__ == "__main__":
     print("测试：", add(2, 3))
     print("测试：", avg([1, 3, 5]))
+    # 这是第二次提交前的修改
